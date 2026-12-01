@@ -1,19 +1,18 @@
 # 안녕하세요, 백엔드 개발자 이현승입니다 👋
 
-요청부터 응답까지, 끝까지 책임지는 백엔드를 만듭니다.
-Spring Boot·Node.js로 API 설계, 데이터 처리, 인증·인가, AWS 인프라와 배포 자동화까지 맡아 왔고,
-생성형 AI 연동도 실제로 운영할 수 있는 형태로 붙입니다.
+Java · Spring Boot를 주력으로 5년 넘게 백엔드를 만들어 왔고, 필요할 때는 Node.js로도 서비스를 개발합니다.
+API 설계, DB 설계·쿼리 튜닝, 인증·인가, AWS 배포 자동화까지 백엔드 전반을 맡아 왔습니다.
 
 - 🏢 현재: (주)엠플랜잇 백엔드 개발자 (2021.03~ / 22개 프로젝트)
-- 🔭 지금 하는 일: NestJS + Gemini·OpenAI·VEO 기반 배너·숏폼·챗봇 서비스와 운영 플랫폼
-- ⚡ 강점: 슬로우 쿼리 튜닝으로 조회 응답 시간 70~90% 단축, AWS 서버리스·CI/CD 자동화
+- ☕ 주력: Java · Spring Boot · MyBatis · MySQL로 공공기관·기업 시스템과 서비스 API 개발
+- 🟢 Node.js: AWS Lambda 기반 데이터 파이프라인, 생성형 AI 연동 서비스 개발
+- ⚡ 강점: 슬로우 쿼리 튜닝으로 조회 응답 시간 70~90% 단축, Spring Security·JWT·OAuth2 인증 체계 구현
 
 ### 🛠 Tech Stack
-**Main** — Spring Boot · Java · MyBatis · MySQL<br>
-**Backend** — Node.js · NestJS · TypeScript · JPA · Spring Security · JWT<br>
-**Data** — Redis · ClickHouse · PostgreSQL · Oracle<br>
-**AI** — Gemini · OpenAI · Claude · VEO · RAG<br>
-**Cloud** — AWS (EC2 · Lambda · S3 · CloudFront · CodePipeline) · Docker
+**Main** — Java · Spring Boot · MyBatis · JPA · Spring Security · MySQL<br>
+**Also** — Node.js · TypeScript · Express<br>
+**Data** — Redis · PostgreSQL · Oracle · MariaDB<br>
+**Cloud** — AWS (EC2 · RDS · Lambda · S3 · CloudFront · CodePipeline) · Docker
 
 ### 📫 Contact
 - Portfolio: https://hdo03072.github.io
