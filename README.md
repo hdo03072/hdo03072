@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://hdo03072.github.io"><img alt="포트폴리오" src="https://img.shields.io/badge/Portfolio-4338CA?style=for-the-badge" /></a>
-  <a href="https://ourday.hs-toy.co.kr/"><img alt="Our Day 서비스" src="https://img.shields.io/badge/Our%20Day-7C3AED?style=for-the-badge" /></a>
+  <a href="https://hdo03072.github.io"><img alt="포트폴리오" src="https://img.shields.io/badge/Portfolio-68564A?style=for-the-badge" /></a>
+  <a href="https://ourday.hs-toy.co.kr/"><img alt="Our Day 서비스" src="https://img.shields.io/badge/Our%20Day-79593E?style=for-the-badge" /></a>
 </p>
 
 <p align="center">
-  <img alt="백엔드 개발 경력 5년 이상" src="https://img.shields.io/badge/Experience-5%2B%20years-4338CA?labelColor=1E1B4B" />
-  <img alt="공공·민간 프로젝트 22건" src="https://img.shields.io/badge/Projects-22-7C3AED?labelColor=1E1B4B" />
+  <img alt="백엔드 개발 경력 5년 이상" src="https://img.shields.io/badge/Experience-5%2B%20years-68564A?labelColor=423832" />
+  <img alt="공공·민간 프로젝트 22건" src="https://img.shields.io/badge/Projects-22-79593E?labelColor=423832" />
 </p>
 
 안녕하세요, 백엔드 개발자 **이현승**입니다.  
@@ -44,8 +44,8 @@ Java와 Spring Boot를 주력으로 API·DB 설계, 인증·인가, 쿼리 튜�
 
 템플릿을 골라 사진과 예식 정보를 편집하고, 완성한 청첩장을 링크나 카카오톡으로 공유할 수 있는 서비스입니다.
 
-<a href="https://ourday.hs-toy.co.kr/"><img alt="서비스 바로가기" src="https://img.shields.io/badge/Live%20Service-7C3AED?style=for-the-badge" /></a>
-<a href="https://ourday.hs-toy.co.kr/preview?templateId=1"><img alt="청첩장 예시 보기" src="https://img.shields.io/badge/Invitation%20Preview-312E81?style=for-the-badge" /></a>
+<a href="https://ourday.hs-toy.co.kr/"><img alt="서비스 바로가기" src="https://img.shields.io/badge/Live%20Service-79593E?style=for-the-badge" /></a>
+<a href="https://ourday.hs-toy.co.kr/preview?templateId=1"><img alt="청첩장 예시 보기" src="https://img.shields.io/badge/Invitation%20Preview-655E57?style=for-the-badge" /></a>
 
 - **백엔드** — Spring Boot·MyBatis·MySQL로 청첩장 발행, 하객 참석 응답, 방명록 API를 개발했습니다.
 - **프론트엔드** — React·TypeScript로 편집 화면과 실시간 미리보기를 구현했습니다.
@@ -53,11 +53,11 @@ Java와 Spring Boot를 주력으로 API·DB 설계, 인증·인가, 쿼리 튜�
 
 ## 🛠 기술 스택
 
-![Java](https://img.shields.io/badge/Java-4338CA?style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4338CA?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4338CA?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-7C3AED?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-7C3AED?style=for-the-badge&logo=docker&logoColor=white)
+![Java](https://img.shields.io/badge/Java-68564A?style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-68564A?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-68564A?style=for-the-badge&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-79593E?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-79593E?style=for-the-badge&logo=docker&logoColor=white)
 
 | 분야 | 기술 |
 | :--- | :--- |
