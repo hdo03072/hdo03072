@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="이현승 · Java와 Spring Boot 백엔드 개발자" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:312E81,100:7C3AED&amp;height=220&amp;section=header&amp;text=Hyunseung%20Lee&amp;fontColor=FFFFFF&amp;fontSize=48&amp;fontAlignY=37&amp;desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot&amp;descSize=17&amp;descAlignY=57" />
+  <img width="100%" alt="이현승 · Java와 Spring Boot 백엔드 개발자" src="./profile-banner.svg" />
 </p>
 
 <p align="center">
@@ -67,5 +67,5 @@ Java와 Spring Boot를 주력으로 API·DB 설계, 인증·인가, 쿼리 튜�
 | **클라우드·배포** | AWS EC2 · RDS · Lambda · S3 · CloudFront · CodePipeline · CodeDeploy · Docker · Terraform |
 
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:312E81,100:7C3AED&amp;height=85&amp;section=footer" />
+  <img width="100%" alt="" src="./profile-footer.svg" />
 </p>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="85" viewBox="0 0 1200 85">
+  <defs>
+    <linearGradient id="footer-gradient">
+      <stop stop-color="#0F172A"/>
+      <stop offset=".55" stop-color="#312E81"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 39C215 83 355 6 600 25S1000 74 1200 34v31a20 20 0 0 1-20 20H20A20 20 0 0 1 0 65Z" fill="url(#footer-gradient)"/>
+</svg>

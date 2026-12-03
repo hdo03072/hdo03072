@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+  <title id="title">Hyunseung Lee — Backend Developer</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0F172A"/>
+      <stop offset=".55" stop-color="#312E81"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="250" rx="20" fill="url(#background)"/>
+  <path d="M0 205C220 156 350 257 570 223S938 143 1200 200v30a20 20 0 0 1-20 20H20a20 20 0 0 1-20-20Z" fill="#C4B5FD" opacity=".17"/>
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="108" fill="#FFFFFF" font-size="60" font-weight="700">Hyunseung Lee</text>
+    <text x="600" y="155" fill="#EDE9FE" font-size="25">Backend Developer · Java &amp; Spring Boot</text>
+  </g>
+</svg>
