@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="이현승 · Java와 Spring Boot 백엔드 개발자" src="./profile-banner.svg" />
+  <img width="100%" alt="이현승 · Java와 Spring Boot 백엔드 개발자" src="./profile-banner-cream.svg" />
 </p>
 
 <p align="center">
@@ -67,5 +67,5 @@ Java와 Spring Boot를 주력으로 API·DB 설계, 인증·인가, 쿼리 튜�
 | **클라우드·배포** | AWS EC2 · RDS · Lambda · S3 · CloudFront · CodePipeline · CodeDeploy · Docker · Terraform |
 
 <p align="center">
-  <img width="100%" alt="" src="./profile-footer.svg" />
+  <img width="100%" alt="" src="./profile-footer-cream.svg" />
 </p>
