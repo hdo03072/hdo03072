@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://hdo03072.github.io"><img alt="포트폴리오" src="https://img.shields.io/badge/Portfolio-68564A?style=for-the-badge" /></a>
   <a href="https://ourday.hs-toy.co.kr/"><img alt="Our Day 서비스" src="https://img.shields.io/badge/Our%20Day-79593E?style=for-the-badge" /></a>
+  <a href="https://erd.hs-toy.co.kr/"><img alt="ERD Base 서비스" src="https://img.shields.io/badge/ERD%20Base-655E57?style=for-the-badge" /></a>
 </p>
 
 <p align="center">
@@ -50,6 +51,17 @@ Java와 Spring Boot를 주력으로 API·DB 설계, 인증·인가, 쿼리 튜�
 - **백엔드** — Spring Boot·MyBatis·MySQL로 청첩장 발행, 하객 참석 응답, 방명록 API를 개발했습니다.
 - **프론트엔드** — React·TypeScript로 편집 화면과 실시간 미리보기를 구현했습니다.
 - **배포·운영** — AWS EC2에서 Docker Compose로 서비스를 운영하고, Terraform으로 인프라와 DNS를 관리합니다.
+
+### ERD Base · DDL과 ERD를 함께 편집하는 협업 도구
+
+CREATE TABLE 문을 붙여넣으면 ERD가 그려지고, ERD에서 고치면 DDL이 다시 만들어지는 서비스입니다. MySQL, MariaDB, PostgreSQL, Oracle 문법을 서로 변환하고, 워크스페이스 멤버와 함께 편집합니다.
+
+<a href="https://erd.hs-toy.co.kr/"><img alt="서비스 바로가기" src="https://img.shields.io/badge/Live%20Service-79593E?style=for-the-badge" /></a>
+
+- **백엔드** — 프레임워크 없이 Node.js 기본 HTTP 서버로 API를 만들고, JWT와 비밀번호 해시를 직접 구현했습니다. MySQL에 저장하며 버전 번호로 동시 저장 충돌을 막습니다.
+- **실시간 협업** — 멤버 추가, 프로젝트 삭제 같은 알림을 SSE로 바로 보내고, 다른 곳에서 로그인하면 기존 세션을 끊습니다.
+- **프론트엔드** — React·Vite로 DDL 편집기와 ERD 캔버스를 만들고, 캔버스에서 테이블·컬럼을 직접 고칠 수 있게 했습니다.
+- **배포·운영** — Our Day와 같은 AWS EC2의 Docker Compose에서 운영하고, Terraform으로 DNS를 관리합니다.
 
 ## 🛠 기술 스택
 
