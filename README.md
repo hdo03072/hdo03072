@@ -63,6 +63,17 @@ CREATE TABLE 문을 붙여넣으면 ERD가 그려지고, ERD에서 고치면 DDL
 - **프론트엔드** — React·Vite로 DDL 편집기와 ERD 캔버스를 만들고, 캔버스에서 테이블·컬럼을 직접 고칠 수 있게 했습니다.
 - **배포·운영** — Our Day와 같은 AWS EC2의 Docker Compose에서 운영하고, Terraform으로 DNS를 관리합니다.
 
+### 고루두루 · 교대 근무표 자동 편성 서비스
+
+교대근무를 운영하는 사업장에서 직원의 재직 기간과 휴가, 근무 규칙을 반영해 월간 근무표를 만들고 확정할 수 있는 서비스입니다. 확정 후 휴가나 퇴사가 생기면 영향을 받는 근무와 대체 인력을 미리 확인하고, 적용한 변경을 근무 칸별 이력으로 확인할 수 있습니다.
+
+<a href="https://goruduru.hs-toy.co.kr/"><img alt="고루두루 서비스 바로가기" src="https://img.shields.io/badge/Live%20Service-79593E?style=for-the-badge" /></a>
+
+- **백엔드** — Java·Spring Boot·MySQL로 근무표 API와 확정 후 변경 이력을 구현했습니다.
+- **근무표 편성** — Timefold Solver로 근무 규칙에 맞는 배치를 계산합니다. 확정 후 재배정할 때는 영향받지 않은 근무를 고정하고 빈 칸만 다시 계산합니다.
+- **프론트엔드** — React·TypeScript로 근무표 검토, 변경 미리보기, 대체 인력 선택 화면을 구현했습니다.
+- **배포·운영** — AWS EC2의 Docker Compose에서 운영하고, Terraform으로 인프라와 DNS를 관리합니다.
+
 ## 🛠 기술 스택
 
 ![Java](https://img.shields.io/badge/Java-68564A?style=for-the-badge)
