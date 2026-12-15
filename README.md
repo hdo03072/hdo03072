@@ -86,7 +86,7 @@ CREATE TABLE 문을 붙여넣으면 ERD가 그려지고, ERD에서 고치면 DDL
 | :--- | :--- |
 | **백엔드** | Java · Spring Boot · Spring Security · MyBatis · JPA |
 | **기타 백엔드** | Node.js · TypeScript · Express |
-| **데이터** | MySQL · PostgreSQL · Oracle · MariaDB · Redis · ClickHouse |
+| **데이터** | MySQL · PostgreSQL · Oracle · MariaDB · ClickHouse |
 | **클라우드·배포** | AWS EC2 · RDS · Lambda · S3 · CloudFront · CodePipeline · CodeDeploy · Docker · Terraform |
 
 <p align="center">
